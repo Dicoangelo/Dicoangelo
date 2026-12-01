@@ -322,6 +322,44 @@ Real-time SSE observability dashboard for sessions, routing, costs, and self-hea
 
 ---
 
+## Black Amethyst · Sovereign 12-Bot Command System
+
+<div align="center">
+
+<a href="https://grokbot-command-mcp.vercel.app">
+  <img src="https://grokbot-command-mcp.vercel.app/assets/motion-constellation.webp" width="100%" alt="Black Amethyst Command System — 12 Sovereign Agents" />
+</a>
+
+<br/>
+
+<table>
+  <tr>
+    <td align="center" width="32%">
+      <a href="https://grokbot-command-mcp.vercel.app">
+        <img src="https://grokbot-command-mcp.vercel.app/assets/dico-pro-loop.webp" width="240" alt="Dico Angelo | Black Amethyst" />
+      </a>
+    </td>
+    <td align="left" width="68%">
+      <strong>Live Sovereign MCP Runtime &amp; Multi-Agent Orchestration Deck</strong><br/><br/>
+      • <strong>12 Active Specialist Agents</strong> styled in obsidian-glass with 12/12 Gemini Omni 1.2 Flash motion loops &amp; Nano Banana Pro 2K/5.5K assets<br/>
+      • <strong>TypeSafe Jev (<code>jev-latest</code>) Live Router</strong> with calibrated probabilities, urgency scoring, approval gating &amp; multi-bot dispatch plans<br/>
+      • <strong>235-Bot GrokFleet Explorer</strong> (93 official + 142 preserved community templates) over Streamable HTTP MCP + SEP-1865 <code>ui://</code> cards<br/><br/>
+      <a href="https://grokbot-command-mcp.vercel.app">
+        <img src="https://img.shields.io/badge/Launch_Command_Console_v3.0-a855f7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Command Console v3.0"/>
+      </a>
+      <a href="https://grokbot-command-mcp.vercel.app/assets/brand-film-dc.mp4">
+        <img src="https://img.shields.io/badge/Watch_42s_Director's_Cut-00d9ff?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="Director's Cut"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
+---
+
 <div align="center">
 
 **Building in public. Shipping sovereign agent infrastructure.**
