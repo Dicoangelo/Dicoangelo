@@ -54,6 +54,7 @@
 [![Research Site](https://img.shields.io/badge/Research_Site_%26_Rhythm_Lab-00d9ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117)](https://burstiness-research.metaventionsai.com)
 [![OpenReview](https://img.shields.io/badge/OpenReview-1E20ig92Zi-00d9ff?style=for-the-badge&labelColor=0d1117)](https://openreview.net/forum?id=1E20ig92Zi)
 [![Code & Artifacts](https://img.shields.io/badge/Code_%26_Artifacts-00d9ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/burstiness-engine/sentence-length-dispersion)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25546569-a855f7?style=for-the-badge&logo=zenodo&logoColor=white&labelColor=0d1117)](https://doi.org/10.5281/zenodo.25546569)
 [![Dataset](https://img.shields.io/badge/HF_Dataset-27K_Generations-00d9ff?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=0d1117)](https://huggingface.co/datasets/burstiness-engine/sentence-length-dispersion)
 
 We formalize sentence-length burstiness as a scale-free point process in word-time using the Goh-Barabási burstiness coefficient with the Kim-Jo finite-$n$ correction ($B_n$), and evaluate **9 frontier model families × 5 prompting modes × 3 seeds (27,000+ paired generations)** against **200 era-, topic-, and register-matched Wikinews articles (2016-2021)**:
@@ -65,9 +66,9 @@ We formalize sentence-length burstiness as a scale-free point process in word-ti
 
 | Artifact | Domain | Status & Links |
 |:---------|:-------|:---------------|
-| **PinForge-CavityOSD v1.3** | Circuit-level IBM Bivariate Bicycle qLDPC & surface code decoding (`quant-ph`, `cs.IT`) | Preprint PDF (11 pp.) · [PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_qec_sota.pdf) · [Code](https://github.com/Dicoangelo/pinforge) |
-| **PinForge-QuasiQuant v1.3** | GPU-native DC-centered Hadamard Lloyd-Max KV-cache (`cs.LG`, `cs.CL`) | Preprint PDF (11 pp.) · [PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_kvcache_sota.pdf) · [Code](https://github.com/Dicoangelo/pinforge) |
-| **Darwin-Immune Meta-Harness Evolution** | Goodhart collusion, mind-virus contagion & catastrophic remembering on 365-day telemetry | Preprint PDF · [PDF](https://github.com/Dicoangelo/darwin-immune-compiler/blob/main/paper/darwin_immune_harness_2026.pdf) · [Code](https://github.com/Dicoangelo/darwin-immune-compiler) |
+| **PinForge-CavityOSD v1.3 (v1.4 Sweep)** | Circuit-level IBM Bivariate Bicycle qLDPC & surface code decoding (`quant-ph`, `cs.IT`) | Preprint PDF (13 pp.) · [PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_qec_sota.pdf) · [DOI](https://doi.org/10.5281/zenodo.25546559) · [Code](https://github.com/Dicoangelo/pinforge) |
+| **PinForge-QuasiQuant v1.3** | GPU-native DC-centered Hadamard Lloyd-Max KV-cache (`cs.LG`, `cs.CL`) | Preprint PDF (11 pp.) · [PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_kvcache_sota.pdf) · [DOI](https://doi.org/10.5281/zenodo.25546559) · [Code](https://github.com/Dicoangelo/pinforge) |
+| **Darwin-Immune Meta-Harness Evolution** | Goodhart collusion, mind-virus contagion & catastrophic remembering on 365-day telemetry | Preprint PDF (10 pp.) · [PDF](https://github.com/Dicoangelo/darwin-immune-compiler/blob/main/paper/darwin_immune_harness_2026.pdf) · [DOI](https://doi.org/10.5281/zenodo.25546561) · [Code](https://github.com/Dicoangelo/darwin-immune-compiler) |
 | **The Convergence Horizon (#001-#010)** | Harness tax audits, memory compaction leases, range-nullspace & spectral contagion | 10 Published Dispatches · [Read Online](https://horizon.metaventionsai.com) |
 
 ---
@@ -89,7 +90,7 @@ I build **sovereign AI agent infrastructure**: cryptographic harness verificatio
 │  ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐       │
 │  │   CAPTURE    │──>│   ROUTING    │──>│ VERIFICATION │──>│  EVOLUTION   │       │
 │  │              │   │              │   │              │   │              │       │
-│  │ PinDrop v1.0 │   │ Meta-Vengine │   │ BoundaryCore │   │ PinForge v1.3│       │
+│  │ PinDrop v1.0 │   │ Meta-Vengine │   │ BoundaryCore │   │ PinForge v1.4│       │
 │  │ ResearchGrav │   │ mlock-lease  │   │ Harness Idx  │   │ DARWIN-ASCENT│       │
 │  │ UCW MCP      │   │ TypeSafe Jev │   │ ForensicSeal │   │ 3D NSGA-II   │       │
 │  └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘       │
@@ -145,18 +146,18 @@ I build **sovereign AI agent infrastructure**: cryptographic harness verificatio
 **Sentence-Length Dispersion Benchmark & Rhythm Lab**
 
 Scale-free point-process formulation of prose rhythm ($B_n$). 27,000+ paired generations across 9 model families and 5 prompting modes, interactive browser Rhythm Lab, narrated research film, and reproducible harness.
-**[Live Site](https://burstiness-research.metaventionsai.com)** · **[GitHub](https://github.com/burstiness-engine/sentence-length-dispersion)** · **[HF Dataset](https://huggingface.co/datasets/burstiness-engine/sentence-length-dispersion)**
+**[Live Site](https://burstiness-research.metaventionsai.com)** · **[GitHub](https://github.com/burstiness-engine/sentence-length-dispersion)** · **[DOI](https://doi.org/10.5281/zenodo.25546569)** · **[HF Dataset](https://huggingface.co/datasets/burstiness-engine/sentence-length-dispersion)**
 
 `Python` `NeurIPS 2026` `NLP Evaluation` `Statistical Auditing`
 
 </td>
 <td width="50%" valign="top">
 
-### [PinForge](https://github.com/Dicoangelo/pinforge) `v1.3.0`
+### [PinForge](https://github.com/Dicoangelo/pinforge) `v1.4.1`
 **Autonomous Cross-Silo R&D Compiler (qLDPC + KV-Cache)**
 
-C++17 Bivariate Bicycle qLDPC Cavity-OSD decoder (`-43.0%` vs `BP+OSD-7`, drop-in Google `sinter` plugin) and GPU-native Hadamard Lloyd-Max KV-cache (`6.70x` Triton CUDA on T4, `101.4x` Apple MLX Metal, `PinForgeKVCache`). 9 Ed25519+Merkle sealed ledgers and 2 preprints.
-**[GitHub](https://github.com/Dicoangelo/pinforge)** · **[QEC PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_qec_sota.pdf)** · **[KV-Cache PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_kvcache_sota.pdf)**
+C++17 Bivariate Bicycle qLDPC Cavity-OSD decoder (35K-shot prestige sweep, `-44.1%` vs `BP+OSD-7`, drop-in Google `sinter` plugin) and GPU-native Hadamard Lloyd-Max KV-cache (`6.70x` Triton CUDA on T4, `101.4x` Apple MLX Metal, `PinForgeKVCache`). 10 Ed25519+Merkle sealed ledgers and 2 preprints.
+**[GitHub](https://github.com/Dicoangelo/pinforge)** · **[DOI](https://doi.org/10.5281/zenodo.25546559)** · **[QEC PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_qec_sota.pdf)** · **[KV-Cache PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_kvcache_sota.pdf)**
 
 `Python` `C++17` `Triton CUDA` `Apple MLX` `sinter`
 
@@ -165,22 +166,22 @@ C++17 Bivariate Bicycle qLDPC Cavity-OSD decoder (`-43.0%` vs `BP+OSD-7`, drop-i
 <tr>
 <td width="50%" valign="top">
 
-### [BoundaryCore (`darwin-immune-compiler`)](https://github.com/Dicoangelo/darwin-immune-compiler) `v0.8.0`
+### [BoundaryCore (`darwin-immune-compiler`)](https://github.com/Dicoangelo/darwin-immune-compiler) `v0.8.1`
 **Adversarial-Immune Multi-Objective Evolutionary Compiler**
 
 Zero-dependency pure-Python stdlib compiler: 3D NSGA-II, BH-FDR Dead-Salmon gate, Silent Collapse Tomography, Cross-Family Spectral Contagion Radar, Range-Nullspace Proof-Carrying Kernel, DARWIN-ASCENT, and ProcrustesRankGate (79 tests).
-**[GitHub](https://github.com/Dicoangelo/darwin-immune-compiler)** · **[Live Showcase](https://dicoangelo.metaventionsai.com/darwin)** · **[Preprint](https://github.com/Dicoangelo/darwin-immune-compiler/blob/main/paper/darwin_immune_harness_2026.pdf)**
+**[GitHub](https://github.com/Dicoangelo/darwin-immune-compiler)** · **[DOI](https://doi.org/10.5281/zenodo.25546561)** · **[Live Showcase](https://dicoangelo.metaventionsai.com/darwin)** · **[Preprint](https://github.com/Dicoangelo/darwin-immune-compiler/blob/main/paper/darwin_immune_harness_2026.pdf)**
 
 `Python stdlib` `Zero Deps` `Spectral Verification` `Ed25519`
 
 </td>
 <td width="50%" valign="top">
 
-### [Harness Index](https://index.metaventionsai.com) `v0.3.0`
+### [Harness Index](https://index.metaventionsai.com) `v0.3.1`
 **Signed Agent Harness Index & Typed Lite-Graph**
 
 Zero-dependency Node 22 index signed with Ed25519 + JCS + RFC 6962 Merkle proofs: 78 primary-source techniques, 414 typed edges, 10 recipes, 11 playbooks, 89/89 live-verified citations, 14 remote `/mcp` tools, Scalar `/docs`, and `/llms.txt`.
-**[Live Index](https://index.metaventionsai.com)** · **[GitHub](https://github.com/Dicoangelo/harness-index)**
+**[Live Index](https://index.metaventionsai.com)** · **[GitHub](https://github.com/Dicoangelo/harness-index)** · **[DOI](https://doi.org/10.5281/zenodo.25546563)**
 
 `Node.js` `Zero Deps` `Remote MCP` `Merkle` `OpenAPI`
 
@@ -217,7 +218,7 @@ Thompson Sampling + Active Inference routing across Claude, GPT, and Gemini pair
 **Cryptographic Context Capsules & Repo Firewall**
 
 Local CLI and offline 5-workspace Web Studio producing `<8 KB` RFC 8032 Ed25519 + RFC 6962 Merkle context capsules, PreCompact Claude Code hook, invisible-Unicode/injection/repo scanner, and DuckDB arXiv bridge (6/6 adversarial benchmark wins).
-**[GitHub](https://github.com/Dicoangelo/pindrop)**
+**[GitHub](https://github.com/Dicoangelo/pindrop)** · **[DOI](https://doi.org/10.5281/zenodo.25546565)**
 
 `Python` `CLI` `Security` `Ed25519` `DuckDB`
 
@@ -336,6 +337,7 @@ Universal Cognitive Wallet capturing 20.16M graph links and 275K+ cognitive even
 | **Harness Index (`v0.3.0`)** | 78 primary specs · 414 typed edges · 89/89 live-verified citations |
 | **ResearchGravity Corpus** | 8,162 sessions · 34,202 findings · 8,426 papers · 9,032 URLs |
 | **Verified Test Suites** | Frontier Alpha 1,505 · ResearchGravity 597 · Meta-Vengine 520 · Coordinator 212 · BoundaryCore 79 · PinForge 45 · PinDrop 26 |
+| **Permanent Zenodo DOIs** | 5 archived software & benchmark DOIs (`10.5281/zenodo.25546559` · `25546561` · `25546563` · `25546565` · `25546569`) |
 | **Technical Dispatches** | 10 issues on *The Convergence Horizon* |
 | **Knowledge Graph & Capture (UCW)** | 20.16M graph links · 275K+ cognitive events |
 | **Self-Heal Auto-Repairs** | 9,153 |
