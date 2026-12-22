@@ -2,17 +2,25 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=750&height=40&lines=NeurIPS+2026+(LP4FM)+%7C+44+repos+%7C+Multi-agent+orchestration+%7C+900K%2B+LOC" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=860&height=40&lines=NeurIPS+2026+(LP4FM)+%C2%B7+Poster+%23114+%C2%B7+Sydney;PinForge+%C2%B7+BoundaryCore+%C2%B7+Harness+Index+%C2%B7+PinDrop;Sovereign+AI+Harnesses+%26+Cryptographic+Verification;Metaventions+AI+%C2%B7+100%2B+Production+MCP+Tools" alt="Typing SVG" />
 
 <br/>
 
 [![Metaventions AI](https://img.shields.io/badge/METAVENTIONS.AI-0d1117?style=for-the-badge&logo=safari&logoColor=00d9ff)](https://metaventionsai.com)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=vercel&logoColor=00d9ff)](https://dicoangelo.metaventionsai.com)
-[![OpenReview](https://img.shields.io/badge/OpenReview-0d1117?style=for-the-badge&logo=arxiv&logoColor=00d9ff)](https://openreview.net/forum?id=1E20ig92Zi)
-[![alphaXiv](https://img.shields.io/badge/alphaXiv-0d1117?style=for-the-badge&logo=google-scholar&logoColor=00d9ff)](https://www.alphaxiv.org/@dico-angelo)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-0d1117?style=for-the-badge&logo=googlescholar&logoColor=00d9ff)](https://scholar.google.com/citations?user=zT3WqY8AAAAJ)
+[![OpenReview](https://img.shields.io/badge/OpenReview-0d1117?style=for-the-badge&logo=arxiv&logoColor=00d9ff)](https://openreview.net/profile?id=~Dico_Angelo1)
+[![alphaXiv](https://img.shields.io/badge/alphaXiv-0d1117?style=for-the-badge&logo=read-the-docs&logoColor=00d9ff)](https://www.alphaxiv.org/@dico-angelo)
 [![ORCID](https://img.shields.io/badge/ORCID-0d1117?style=for-the-badge&logo=orcid&logoColor=00d9ff)](https://orcid.org/0009-0001-6291-7311)
-[![X](https://img.shields.io/badge/@dicoangelo-0d1117?style=for-the-badge&logo=x&logoColor=00d9ff)](https://twitter.com/dicoangelo)
-[![LinkedIn](https://img.shields.io/badge/dico--angelo-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d9ff)](https://linkedin.com/in/dico-angelo)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=00d9ff)](https://huggingface.co/Dicoangelo)
+
+<br/>
+
+[![Harness Index](https://img.shields.io/badge/Harness_Index-0d1117?style=for-the-badge&logo=bookstack&logoColor=00d9ff)](https://index.metaventionsai.com)
+[![Convergence Horizon](https://img.shields.io/badge/Convergence_Horizon-0d1117?style=for-the-badge&logo=rss&logoColor=00d9ff)](https://horizon.metaventionsai.com)
+[![Zero-Upload Auditor](https://img.shields.io/badge/Zero--Upload_Auditor-0d1117?style=for-the-badge&logo=shield&logoColor=00d9ff)](https://hq.metaventionsai.com/audit)
+[![X](https://img.shields.io/badge/@dicoangelo-0d1117?style=for-the-badge&logo=x&logoColor=00d9ff)](https://x.com/dicoangelo)
+[![LinkedIn](https://img.shields.io/badge/dico--angelo-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d9ff)](https://www.linkedin.com/in/dico-angelo/)
 [![Substack](https://img.shields.io/badge/Newsletter-0d1117?style=for-the-badge&logo=substack&logoColor=00d9ff)](https://substack.com/@thedicoangelo)
 
 <br/>
@@ -22,7 +30,7 @@
 </a>
 <img src="https://komarev.com/ghpvc/?username=Dicoangelo&color=00d9ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 <a href="https://github.com/Dicoangelo?tab=repositories">
-  <img src="https://img.shields.io/badge/dynamic/json?logo=github&label=Repos&style=for-the-badge&labelColor=0d1117&color=00d9ff&query=%24.public_repos&url=https://api.github.com/users/Dicoangelo" alt="Repos"/>
+  <img src="https://img.shields.io/badge/dynamic/json?logo=github&label=Public%20Repos&style=for-the-badge&labelColor=0d1117&color=00d9ff&query=%24.public_repos&url=https://api.github.com/users/Dicoangelo" alt="Public Repos"/>
 </a>
 
 </div>
@@ -37,59 +45,68 @@
 
 ---
 
-## Research • NeurIPS 2026 (LP4FM)
+## Research · NeurIPS 2026 (LP4FM) & Preprints
 
 ### [Can Prompting Reliably Close the Sentence-Length Dispersion Gap?](https://burstiness-research.metaventionsai.com)
 
-**Vittoria Lanzo & Dico Angelo** · *NeurIPS 2026 Workshop on Linguistic Principles for Foundation Models (LP4FM) · Poster #114 · Sydney*
+**Vittoria Lanzo & Dico Angelo** · *NeurIPS 2026 Workshop on Linguistic Principles for Foundation Models (LP4FM) · Accept (Poster #114) · Sydney*
 
 [![Research Site](https://img.shields.io/badge/Research_Site_%26_Rhythm_Lab-00d9ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117)](https://burstiness-research.metaventionsai.com)
 [![OpenReview](https://img.shields.io/badge/OpenReview-1E20ig92Zi-00d9ff?style=for-the-badge&labelColor=0d1117)](https://openreview.net/forum?id=1E20ig92Zi)
 [![Code & Artifacts](https://img.shields.io/badge/Code_%26_Artifacts-00d9ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/burstiness-engine/sentence-length-dispersion)
 [![Dataset](https://img.shields.io/badge/HF_Dataset-27K_Generations-00d9ff?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=0d1117)](https://huggingface.co/datasets/burstiness-engine/sentence-length-dispersion)
 
-We formalize sentence-length burstiness as a scale-free point process in word-time using the Goh–Barabási burstiness coefficient with the Kim–Jo finite-$n$ correction ($B_n$), and evaluate **9 frontier model families × 5 prompting modes × 3 seeds (27,000 generations)** against **200 era-, topic-, and register-matched Wikinews articles (2016–2021)**:
-- **Prompting moves rhythm; it does not aim it:** Across all 45 model-by-mode cells, **32 land significantly flatter** than human prose, **9 show no significant difference**, and **4 overshoot into higher dispersion**.
+We formalize sentence-length burstiness as a scale-free point process in word-time using the Goh-Barabási burstiness coefficient with the Kim-Jo finite-$n$ correction ($B_n$), and evaluate **9 frontier model families × 5 prompting modes × 3 seeds (27,000+ paired generations)** against **200 era-, topic-, and register-matched Wikinews articles (2016-2021)**:
+- **Prompting moves rhythm; it does not aim it:** Across all 45 model-by-mode cells in the camera-ready census, **32 land significantly flatter** than human prose, **9 show no significant difference**, and **4 overshoot into higher dispersion**.
 - **Few-shot exemplars flatten output:** Supplying median human news exemplars produces flatter text than instruction alone across **9 of 9 model families**.
 - **Normalization reverses raw artifacts:** Uniformly stripping markdown scaffolding before scoring overturns an apparent raw instruction-mode equivalence verdict ($d = -0.006$ raw vs. $d = -0.035, p < 10^{-4}$ normalized).
 
+### Working Preprints & Technical Dispatches (Dec 2026)
+
+| Artifact | Domain | Status & Links |
+|:---------|:-------|:---------------|
+| **PinForge-CavityOSD v1.3** | Circuit-level IBM Bivariate Bicycle qLDPC & surface code decoding (`quant-ph`, `cs.IT`) | Preprint PDF (11 pp.) · [PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_qec_sota.pdf) · [Code](https://github.com/Dicoangelo/pinforge) |
+| **PinForge-QuasiQuant v1.3** | GPU-native DC-centered Hadamard Lloyd-Max KV-cache (`cs.LG`, `cs.CL`) | Preprint PDF (11 pp.) · [PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_kvcache_sota.pdf) · [Code](https://github.com/Dicoangelo/pinforge) |
+| **Darwin-Immune Meta-Harness Evolution** | Goodhart collusion, mind-virus contagion & catastrophic remembering on 365-day telemetry | Preprint PDF · [PDF](https://github.com/Dicoangelo/darwin-immune-compiler/blob/main/paper/darwin_immune_harness_2026.pdf) · [Code](https://github.com/Dicoangelo/darwin-immune-compiler) |
+| **The Convergence Horizon (#001-#010)** | Harness tax audits, memory compaction leases, range-nullspace & spectral contagion | 10 Published Dispatches · [Read Online](https://horizon.metaventionsai.com) |
+
 ---
 
-## The Antigravity Ecosystem
+## The Antigravity & Metaventions Ecosystem
 
 > *"Let the invention be hidden in your vision."*
 
-I build **sovereign AI agent infrastructure**: multi-agent orchestration, MCP protocol servers, TypeSafe System One (`Jev`) decision gates, and self-improving routing engines. 44 repositories, 900K+ lines of production code, all CI green. Production systems with verifiable telemetry.
+I build **sovereign AI agent infrastructure**: cryptographic harness verification, adversarial-immune evolutionary compilers, MCP protocol servers, multi-provider routing with lossless memory locks, and reproducible research systems with Ed25519 + Merkle receipts.
 
 <br/>
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────────┐
-│                    ANTIGRAVITY • SOVEREIGN AI INFRASTRUCTURE                     │
-│                         44 repos  •  900K+ LOC  •  All CI green                 │
+│                  METAVENTIONS AI · SOVEREIGN AGENT INFRASTRUCTURE                │
+│                29 Public Repos · 61 Total · 101 Production MCP Tools             │
 ├──────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                  │
-│  ┌─────────────┐    ┌─────────────┐    ┌─────────────┐    ┌─────────────┐      │
-│  │   CAPTURE   │───▶│   ROUTING   │───▶│  JUDGMENT   │───▶│  RECOVERY   │      │
-│  │             │    │             │    │             │    │             │      │
-│  │ 58 MCP      │    │ System One  │    │ Jev + ACE   │    │ Self-Heal   │      │
-│  │ Tools       │    │ Jev / Haiku │    │ Calibrated  │    │ 9,153       │      │
-│  │ 2 Servers   │    │ Multi-model │    │ Gates       │    │ auto-fixes  │      │
-│  └─────────────┘    └─────────────┘    └─────────────┘    └─────────────┘      │
+│  ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐       │
+│  │   CAPTURE    │──>│   ROUTING    │──>│ VERIFICATION │──>│  EVOLUTION   │       │
+│  │              │   │              │   │              │   │              │       │
+│  │ PinDrop v1.0 │   │ Meta-Vengine │   │ BoundaryCore │   │ PinForge v1.3│       │
+│  │ ResearchGrav │   │ mlock-lease  │   │ Harness Idx  │   │ DARWIN-ASCENT│       │
+│  │ UCW MCP      │   │ TypeSafe Jev │   │ ForensicSeal │   │ 3D NSGA-II   │       │
+│  └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘       │
 │                                                                                  │
-│     ┌─────────────────────────────────────────────────────────────────┐         │
-│     │                   AGENT ORCHESTRATION                           │         │
-│     │   11 Council Agents  •  4 Strategies  •  212 Tests             │         │
-│     │   SUPERMAX ──coordinates──▶ Specialists ──evaluate──▶ Out      │         │
-│     └─────────────────────────────────────────────────────────────────┘         │
-│                                    │                                             │
-│       ┌────────────────────────────┼────────────────────────────┐               │
-│       ▼                            ▼                            ▼               │
-│ ┌─────────────┐  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐            │
-│ │  Research   │  │ FriendlyFace│  │  Frontier   │  │   OS-App    │            │
-│ │  Gravity    │  │ Forensic AI │  │  Alpha      │  │  Sovereign  │            │
-│ │  MCP + KG   │  │  Evidence   │  │  AI Finance │  │  Desktop OS │            │
-│ └─────────────┘  └─────────────┘  └─────────────┘  └─────────────┘            │
+│      ┌────────────────────────────────────────────────────────────────────┐      │
+│      │                  MCP & MULTI-AGENT ORCHESTRATION                   │      │
+│      │   101 Live MCP Tools · 11 Council Agents · 212 Coordinator Tests   │      │
+│      │   Ed25519 + RFC 6962 Merkle Sealed Receipts · Zero-Upload Audit    │      │
+│      └────────────────────────────────────────────────────────────────────┘      │
+│                                        │                                         │
+│         ┌──────────────────────────────┼──────────────────────────────┐          │
+│         v                              v                              v          │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐          │
+│  │  Burstiness  │  │ FriendlyFace │  │   Frontier   │  │   PinForge   │          │
+│  │ NeurIPS 2026 │  │ Forensic AI  │  │  Alpha v2.1  │  │ qLDPC & KV   │          │
+│  │ LP4FM #114   │  │  EU AI Act   │  │ 76 Factors   │  │ Triton / MLX │          │
+│  └──────────────┘  └──────────────┘  └──────────────┘  └──────────────┘          │
 │                                                                                  │
 └──────────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -98,34 +115,19 @@ I build **sovereign AI agent infrastructure**: multi-agent orchestration, MCP pr
 
 ---
 
-## MCP Protocol Infrastructure
+## MCP Protocol & Verification Infrastructure
 
 <div align="center">
 
-| Server | Tools | Function |
-|:------:|:-----:|:--------:|
-| **[ResearchGravity](https://github.com/Dicoangelo/ResearchGravity)** | 21 | Knowledge graph, hybrid search, coherence detection, research delegation |
-| **[notebooklm-mcp-cli](https://github.com/Dicoangelo/notebooklm-mcp-cli)** | 37 | Notebook management, source curation, AI content generation |
+| Server / Runtime | Tools | Function |
+|:-----------------|:-----:|:---------|
+| **[ResearchGravity](https://github.com/Dicoangelo/ResearchGravity)** | 50 | Temporal knowledge graph, hybrid search, coherence, delegation, visual & basix MCP (+47 bundled NotebookLM tools) |
+| **[notebooklm-mcp-cli](https://github.com/Dicoangelo/notebooklm-mcp-cli)** | 37 | Notebook management, source curation, audio/report studio automation |
+| **[Harness Index](https://index.metaventionsai.com)** ([GitHub](https://github.com/Dicoangelo/harness-index)) | 14 | Remote Streamable HTTP `/mcp` + 3 `harness://` resources over 78 Ed25519-signed primary specs & 414 typed edges |
+| **[Meta-Vengine `mlock-lease`](https://github.com/Dicoangelo/meta-vengine)** | Proxy | Pure-stdlib HTTP/SSE/MCP reverse proxy (`mlock serve`), lossless `zlib-9` Merkle vault & 7-vector repo firewall (`mlock scan-repo`) |
+| **[Zero-Upload Auditor](https://hq.metaventionsai.com/audit)** | Client | 100% client-side (`CSP: connect-src 'none'`) SIGTHRASH v2 / KEEL trace & AI Hulud pre-trust auditor |
 
-**58 production MCP tools.** Built, debugged, running daily.
-
-</div>
-
-<br/>
-
----
-
-## Agent Orchestration & TypeSafe Jev Gates
-
-<div align="center">
-
-| System | What It Does |
-|:------:|:------------:|
-| **[Antigravity Coordinator](https://github.com/Dicoangelo/antigravity-coordinator)** | `pip`-installable multi-agent framework: parallel research, consensus voting (ACE), 212 tests, strict `mypy` |
-| **[Meta-Vengine](https://github.com/Dicoangelo/meta-vengine)** | Self-improving routing engine across Claude, GPT, and Gemini with System One (`Jev` / Haiku) typed routing |
-| **Belay Superharness** | TypeSafe `Jev` (`jev-latest`) preflight and post-gate pipeline runtime: `Choice`, `Score`, and `Noul` judgments before destructive writes |
-| **[CPB-Core](https://github.com/Dicoangelo/cpb-core)** | Cognitive Precision Bridge: precision-aware TypeScript orchestration through RLM, ACE, and routing |
-| **SUPERMAX + 35 Hooks** | 11 specialist council agents, 17 workflow skills, velocity sampling, session telemetry, and automated error recovery |
+**101 public MCP tools** across live servers, paired with cryptographic verification and zero-upload local tooling.
 
 </div>
 
@@ -142,43 +144,115 @@ I build **sovereign AI agent infrastructure**: multi-agent orchestration, MCP pr
 ### [Burstiness Engine (LP4FM @ NeurIPS 2026)](https://burstiness-research.metaventionsai.com)
 **Sentence-Length Dispersion Benchmark & Rhythm Lab**
 
-Scale-free point-process formulation of prose rhythm ($B_n$). 27,000 paired generations across 9 model families and 5 prompting modes, interactive browser Rhythm Lab, and reproducible evaluation harness.
-**[Live Site](https://burstiness-research.metaventionsai.com)** • **[GitHub](https://github.com/burstiness-engine/sentence-length-dispersion)** • **[HF Dataset](https://huggingface.co/datasets/burstiness-engine/sentence-length-dispersion)**
+Scale-free point-process formulation of prose rhythm ($B_n$). 27,000+ paired generations across 9 model families and 5 prompting modes, interactive browser Rhythm Lab, narrated research film, and reproducible harness.
+**[Live Site](https://burstiness-research.metaventionsai.com)** · **[GitHub](https://github.com/burstiness-engine/sentence-length-dispersion)** · **[HF Dataset](https://huggingface.co/datasets/burstiness-engine/sentence-length-dispersion)**
 
 `Python` `NeurIPS 2026` `NLP Evaluation` `Statistical Auditing`
 
 </td>
 <td width="50%" valign="top">
 
-### [ResearchGravity](https://github.com/Dicoangelo/ResearchGravity) `v5.0`
-**Research Intelligence + MCP Servers**
+### [PinForge](https://github.com/Dicoangelo/pinforge) `v1.3.0`
+**Autonomous Cross-Silo R&D Compiler (qLDPC + KV-Cache)**
 
-6,914 sessions, 33,240 findings, 69K+ tool events. 21 MCP tools for knowledge graph, hybrid search, and coherence detection. Temporal knowledge graph + ReACT synthesis.
-**[GitHub](https://github.com/Dicoangelo/ResearchGravity)** • **[Metaventions AI](https://metaventionsai.com)**
+C++17 Bivariate Bicycle qLDPC Cavity-OSD decoder (`-43.0%` vs `BP+OSD-7`, drop-in Google `sinter` plugin) and GPU-native Hadamard Lloyd-Max KV-cache (`6.70x` Triton CUDA on T4, `101.4x` Apple MLX Metal, `PinForgeKVCache`). 9 Ed25519+Merkle sealed ledgers and 2 preprints.
+**[GitHub](https://github.com/Dicoangelo/pinforge)** · **[QEC PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_qec_sota.pdf)** · **[KV-Cache PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_kvcache_sota.pdf)**
 
-`Python` `SQLite` `Qdrant` `MCP`
+`Python` `C++17` `Triton CUDA` `Apple MLX` `sinter`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [FriendlyFace](https://friendlyface.metaventionsai.com)
-**Forensic AI Evidence Platform**
+### [BoundaryCore (`darwin-immune-compiler`)](https://github.com/Dicoangelo/darwin-immune-compiler) `v0.8.0`
+**Adversarial-Immune Multi-Objective Evolutionary Compiler**
 
-Cryptographic forensic evidence generation and compliance verification layer (`ForensicSeal`) for AI systems, built for EU AI Act Annex III traceability and auditability.
-**[Live Platform](https://friendlyface.metaventionsai.com)**
+Zero-dependency pure-Python stdlib compiler: 3D NSGA-II, BH-FDR Dead-Salmon gate, Silent Collapse Tomography, Cross-Family Spectral Contagion Radar, Range-Nullspace Proof-Carrying Kernel, DARWIN-ASCENT, and ProcrustesRankGate (79 tests).
+**[GitHub](https://github.com/Dicoangelo/darwin-immune-compiler)** · **[Live Showcase](https://dicoangelo.metaventionsai.com/darwin)** · **[Preprint](https://github.com/Dicoangelo/darwin-immune-compiler/blob/main/paper/darwin_immune_harness_2026.pdf)**
 
-`Python` `Forensic AI` `Compliance` `Cryptography`
+`Python stdlib` `Zero Deps` `Spectral Verification` `Ed25519`
 
 </td>
 <td width="50%" valign="top">
 
-### [OS-App](https://app.metaventionsai.com)
-**Sovereign AI Operating System**
+### [Harness Index](https://index.metaventionsai.com) `v0.3.0`
+**Signed Agent Harness Index & Typed Lite-Graph**
 
-React 19 + Vite + Zustand desktop shell for the Antigravity ecosystem. Voice intent and background daemons gated by TypeSafe `Jev` (`System One`) judgments over a zero-secret CORS relay.
-**[Live App](https://app.metaventionsai.com)**
+Zero-dependency Node 22 index signed with Ed25519 + JCS + RFC 6962 Merkle proofs: 78 primary-source techniques, 414 typed edges, 10 recipes, 11 playbooks, 89/89 live-verified citations, 14 remote `/mcp` tools, Scalar `/docs`, and `/llms.txt`.
+**[Live Index](https://index.metaventionsai.com)** · **[GitHub](https://github.com/Dicoangelo/harness-index)**
+
+`Node.js` `Zero Deps` `Remote MCP` `Merkle` `OpenAPI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [ResearchGravity](https://github.com/Dicoangelo/ResearchGravity) `v7.0`
+**Research Intelligence Corpus & MCP Suite**
+
+Verified local corpus of 8,162 sessions, 34,202 findings, 8,426 papers, and 9,032 URLs. 50 MCP tools (39 core + 8 visual + 3 basix), Phase 1-5 Meta-Harness Compiler, Darwin-Immune Evolver, and 597 pytest tests.
+**[GitHub](https://github.com/Dicoangelo/ResearchGravity)** · **[Metaventions AI](https://metaventionsai.com)**
+
+`Python` `SQLite` `Qdrant` `MCP`
+
+</td>
+<td width="50%" valign="top">
+
+### [Meta-Vengine & `mlock-lease`](https://github.com/Dicoangelo/meta-vengine) `v0.3.1`
+**Multi-Provider Routing Engine & Cryptographic Compaction Proxy**
+
+Thompson Sampling + Active Inference routing across Claude, GPT, and Gemini paired with pure-stdlib BoundaryCore `mlock-lease`: HTTP/SSE/MCP reverse proxy (`mlock serve`), lossless `zlib-9` Merkle vault, SIGTHRASH v2, `@metaventions/mlock-verify`, and `mlock scan-repo` firewall (520 tests).
+**[GitHub](https://github.com/Dicoangelo/meta-vengine)** · **[Zero-Upload Auditor](https://hq.metaventionsai.com/audit)**
+
+`Python` `TypeScript` `MCP Proxy` `Ed25519`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [PinDrop](https://github.com/Dicoangelo/pindrop) `v1.0.0`
+**Cryptographic Context Capsules & Repo Firewall**
+
+Local CLI and offline 5-workspace Web Studio producing `<8 KB` RFC 8032 Ed25519 + RFC 6962 Merkle context capsules, PreCompact Claude Code hook, invisible-Unicode/injection/repo scanner, and DuckDB arXiv bridge (6/6 adversarial benchmark wins).
+**[GitHub](https://github.com/Dicoangelo/pindrop)**
+
+`Python` `CLI` `Security` `Ed25519` `DuckDB`
+
+</td>
+<td width="50%" valign="top">
+
+### [Frontier Alpha](https://frontier-alpha.metaventionsai.com) `v2.1.0`
+**Cognitive Factor Intelligence Platform**
+
+76 quantitative factors, CVRF episodic belief loop, BoundaryCore Spectral Contagion Radar, Silent Collapse Tomography, Range-Nullspace Kernel, IRMV allocator, Martingale-CEGAR SupFDR, paper trading, and 1,505 Vitest tests.
+**[Live Platform](https://frontier-alpha.metaventionsai.com)** · **[Boundary Lab](https://frontier-alpha.metaventionsai.com/boundary)** · **[GitHub](https://github.com/Dicoangelo/frontier-alpha)**
+
+`TypeScript` `React 19` `Fastify` `Quant Finance`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [FriendlyFace V2](https://friendlyface.metaventionsai.com)
+**Forensic AI Evidence & Compliance Platform**
+
+6-layer forensic AI compliance and `ForensicSeal` platform built on Safiia Mohammed's ICDF2C 2024 schema: hash chains, Merkle trees, Schnorr ZK proofs, DIDs/VCs, EU AI Act Annex III/IV traceability, 118 FastAPI endpoints, and Streamable HTTP MCP.
+**[Live Platform](https://friendlyface.metaventionsai.com)**
+
+`Python` `FastAPI` `Forensic AI` `Cryptography` `EU AI Act`
+
+</td>
+<td width="50%" valign="top">
+
+### [OS-App](https://app.metaventionsai.com) & [Command HQ](https://hq.metaventionsai.com)
+**Sovereign AI Desktop Shell & Convergence Control Plane**
+
+React 19 + Vite + Zustand desktop shell gated by TypeSafe `Jev` judgments alongside Metaventions Command HQ, *The Convergence Horizon* (10 issues), and the client-side Zero-Upload Auditor.
+**[OS-App](https://app.metaventionsai.com)** · **[Command HQ](https://hq.metaventionsai.com)** · **[Horizon](https://horizon.metaventionsai.com)**
 
 `React 19` `TypeScript` `TypeSafe Jev` `Zustand`
 
@@ -187,72 +261,24 @@ React 19 + Vite + Zustand desktop shell for the Antigravity ecosystem. Voice int
 <tr>
 <td width="50%" valign="top">
 
-### [Meta-Vengine](https://github.com/Dicoangelo/meta-vengine) `v1.2`
-**Self-Improving Routing Engine**
+### [Antigravity Coordinator](https://github.com/Dicoangelo/antigravity-coordinator) & [CPB-Core](https://github.com/Dicoangelo/cpb-core)
+**Multi-Agent Orchestration & Consensus Frameworks**
 
-Multi-provider routing (Claude, GPT, Gemini) with TypeSafe System One (`Jev` / Haiku) typed classification, energy-aware Cognitive OS, and self-healing recovery (9,153 auto-repairs).
-**[GitHub](https://github.com/Dicoangelo/meta-vengine)**
+`pip`-installable Python framework for parallel research, ACE consensus voting, and multi-agent decomposition (212 passing tests, strict `mypy`), paired with TypeScript precision-aware orchestration in `cpb-core`.
+**[Coordinator](https://github.com/Dicoangelo/antigravity-coordinator)** · **[CPB-Core](https://github.com/Dicoangelo/cpb-core)**
 
-`Python` `JavaScript` `TypeSafe Jev` `Self-Improving`
-
-</td>
-<td width="50%" valign="top">
-
-### [Frontier Alpha](https://frontier-alpha.metaventionsai.com)
-**Cognitive Factor Intelligence Platform**
-
-AI-powered portfolio optimization with 80+ quantitative factors, episodic learning (CVRF), Alpaca paper trading integration, and explainable factor recommendations.
-**[Live Platform](https://frontier-alpha.metaventionsai.com)** • **[GitHub](https://github.com/Dicoangelo/frontier-alpha)**
-
-`TypeScript` `Python` `Quantitative Finance` `Fastify`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Antigravity Coordinator](https://github.com/Dicoangelo/antigravity-coordinator)
-**Multi-Agent Orchestration Framework**
-
-`pip`-installable Python framework for parallel research, consensus voting (ACE), and multi-agent task decomposition. 212 passing tests and strict `mypy` type safety.
-**[GitHub](https://github.com/Dicoangelo/antigravity-coordinator)**
-
-`Python` `Multi-Agent` `Orchestration` `MCP`
+`Python` `TypeScript` `Multi-Agent` `ACE Consensus`
 
 </td>
 <td width="50%" valign="top">
 
-### [CareerCoachAntigravity](https://careers.metaventionsai.com)
-**Career Intelligence Platform**
+### [UCW](https://github.com/Dicoangelo/ucw), [Portfolio](https://dicoangelo.metaventionsai.com) & [Command Center](https://github.com/Dicoangelo/claude-command-center)
+**Cross-Platform Capture & Telemetry Showcase**
 
-Next.js 15 platform with NSRG (229 patterns) and a Multi-Agent Hiring Committee for deep resume diagnostics, role fit analysis, and compensation intelligence.
-**[Live Platform](https://careers.metaventionsai.com)** • **[MVP Repo](https://github.com/Dicoangelo/career-coach-mvp)**
+Universal Cognitive Wallet capturing 20.16M graph links and 275K+ cognitive events across Claude, ChatGPT, and Gemini, paired with the live Next.js 16 engineering portfolio and SSE observability dashboard.
+**[Portfolio](https://dicoangelo.metaventionsai.com)** · **[UCW](https://github.com/Dicoangelo/ucw)** · **[Command Center](https://github.com/Dicoangelo/claude-command-center)**
 
-`Next.js 15` `TypeScript` `Multi-Agent`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [UCW](https://github.com/Dicoangelo/ucw)
-**Universal Cognitive Wallet**
-
-Cross-platform AI session capture via MCP. 20.16M graph links and 275K+ cognitive events captured across Claude, ChatGPT, and Gemini into a sovereign local store.
-**[GitHub](https://github.com/Dicoangelo/ucw)**
-
-`Python` `MCP` `Local-First` `Knowledge Graph`
-
-</td>
-<td width="50%" valign="top">
-
-### [Claude Command Center](https://github.com/Dicoangelo/claude-command-center) & [Portfolio](https://dicoangelo.metaventionsai.com)
-**Real-Time Telemetry & Production Showcase**
-
-Real-time SSE observability dashboard for sessions, routing, costs, and self-healing health, paired with the interactive Metaventions AI engineering portfolio.
-**[Live Portfolio](https://dicoangelo.metaventionsai.com)** • **[Command Center Repo](https://github.com/Dicoangelo/claude-command-center)** • **[Portfolio Repo](https://github.com/Dicoangelo/dicoangelo.metaventions)**
-
-`TypeScript` `Next.js 16` `React 19` `Observability`
+`Python` `Next.js 16` `React 19` `MCP` `SSE`
 
 </td>
 </tr>
@@ -270,21 +296,25 @@ Real-time SSE observability dashboard for sessions, routing, costs, and self-hea
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
-**AI, Judgments & Protocols**
+**AI, Kernels & Protocols**
 
 ![Anthropic](https://img.shields.io/badge/Claude-D4A574?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![TypeSafe Jev](https://img.shields.io/badge/TypeSafe_Jev_(System_One)-00d9ff?style=for-the-badge&logoColor=white&labelColor=0d1117)
-![MCP](https://img.shields.io/badge/MCP_Protocol-00d9ff?style=for-the-badge&logoColor=white)
+![Triton CUDA](https://img.shields.io/badge/Triton_CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Apple MLX](https://img.shields.io/badge/Apple_MLX-000000?style=for-the-badge&logo=apple&logoColor=white)
+![TypeSafe Jev](https://img.shields.io/badge/TypeSafe_Jev-00d9ff?style=for-the-badge&logoColor=white&labelColor=0d1117)
+![MCP](https://img.shields.io/badge/MCP_Protocol-00d9ff?style=for-the-badge&logoColor=white&labelColor=0d1117)
 
-**Infrastructure**
+**Verification & Infrastructure**
 
+![Ed25519 & Merkle](https://img.shields.io/badge/Ed25519_%2B_Merkle-a855f7?style=for-the-badge&logoColor=white&labelColor=0d1117)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Fly.io](https://img.shields.io/badge/Fly.io-7B36ED?style=for-the-badge&logo=flydotio&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
@@ -298,23 +328,17 @@ Real-time SSE observability dashboard for sessions, routing, costs, and self-hea
 
 <div align="center">
 
-| Metric | Value |
-|:------:|:-----:|
-| **NeurIPS 2026 (LP4FM) Benchmark** | 27,000 generations (9 model families × 5 modes) |
-| **Repositories** | 44 |
-| **Lines of Code** | 900K+ |
-| **MCP Tools** | 58 (2 servers) |
-| **Agent Council** | 11 specialists |
-| **Coordinator Test Suite** | 212 passing |
-| **Knowledge Graph Links** | 20.16M |
-| **Cognitive Events** | 275,796 |
-| **Sessions Captured** | 6,914 |
-| **Findings Extracted** | 33,240 |
-| **Tool Events** | 69,016 |
-| **Self-Heal Repairs** | 9,153 |
-| **Cache Efficiency** | 99.88% |
-| **Custom Skills & Hooks** | 17 skills • 35 hooks |
-| **CI Status** | All green |
+| Metric | Verified Value |
+|:------:|:--------------:|
+| **NeurIPS 2026 (LP4FM) Benchmark** | 27,000+ generations (9 model families × 5 modes × 3 seeds) |
+| **GitHub Repositories** | 29 public · 61 total |
+| **Public MCP Tools** | 101 (ResearchGravity 50 · NotebookLM CLI 37 · Harness Index 14) |
+| **Harness Index (`v0.3.0`)** | 78 primary specs · 414 typed edges · 89/89 live-verified citations |
+| **ResearchGravity Corpus** | 8,162 sessions · 34,202 findings · 8,426 papers · 9,032 URLs |
+| **Verified Test Suites** | Frontier Alpha 1,505 · ResearchGravity 597 · Meta-Vengine 520 · Coordinator 212 · BoundaryCore 79 · PinForge 45 · PinDrop 26 |
+| **Technical Dispatches** | 10 issues on *The Convergence Horizon* |
+| **Knowledge Graph & Capture (UCW)** | 20.16M graph links · 275K+ cognitive events |
+| **Self-Heal Auto-Repairs** | 9,153 |
 
 </div>
 
@@ -327,7 +351,7 @@ Real-time SSE observability dashboard for sessions, routing, costs, and self-hea
 <div align="center">
 
 <a href="https://grokbot-command-mcp.vercel.app">
-  <img src="https://grokbot-command-mcp.vercel.app/assets/motion-constellation.webp" width="100%" alt="Black Amethyst Command System — 12 Sovereign Agents" />
+  <img src="https://grokbot-command-mcp.vercel.app/assets/motion-constellation.webp" width="100%" alt="Black Amethyst Command System - 12 Sovereign Agents" />
 </a>
 
 <br/>
@@ -345,10 +369,10 @@ Real-time SSE observability dashboard for sessions, routing, costs, and self-hea
       • <strong>TypeSafe Jev (<code>jev-latest</code>) Live Router</strong> with calibrated probabilities, urgency scoring, approval gating &amp; multi-bot dispatch plans<br/>
       • <strong>235-Bot GrokFleet Explorer</strong> (93 official + 142 preserved community templates) over Streamable HTTP MCP + SEP-1865 <code>ui://</code> cards<br/><br/>
       <a href="https://grokbot-command-mcp.vercel.app">
-        <img src="https://img.shields.io/badge/Launch_Command_Console_v3.0-a855f7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Command Console v3.0"/>
+        <img src="https://img.shields.io/badge/Launch_Command_Console_v3.1-a855f7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Command Console v3.1"/>
       </a>
       <a href="https://grokbot-command-mcp.vercel.app/assets/brand-film-dc.mp4">
-        <img src="https://img.shields.io/badge/Watch_42s_Director's_Cut-00d9ff?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="Director's Cut"/>
+        <img src="https://img.shields.io/badge/Watch_42s_Directors_Cut-00d9ff?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="Director's Cut"/>
       </a>
     </td>
   </tr>
@@ -366,12 +390,18 @@ Real-time SSE observability dashboard for sessions, routing, costs, and self-hea
 
 <br/>
 
-*Focused on: Statistical LLM Evaluation (Burstiness Engine • NeurIPS 2026 LP4FM) • Forensic AI (FriendlyFace) • Research Intelligence (ResearchGravity) • Sovereign OS (OS-App) • Portfolio Optimization (Frontier Alpha) • Cross-Platform Capture (UCW)*
+*Focused on: Statistical LLM Evaluation (NeurIPS 2026 LP4FM) · Cross-Silo R&D & qLDPC/KV-Cache (PinForge) · Adversarial-Immune Harnesses (BoundaryCore & Harness Index) · Cryptographic Context & Memory Locks (PinDrop & `mlock-lease`) · Forensic AI (FriendlyFace) · Quantitative Finance (Frontier Alpha)*
 
 <br/>
 
 <a href="https://burstiness-research.metaventionsai.com">
   <img src="https://img.shields.io/badge/NeurIPS_2026_LP4FM_Paper-00d9ff?style=for-the-badge&logo=arxiv&logoColor=white&labelColor=0d1117" alt="NeurIPS 2026 Paper"/>
+</a>
+<a href="https://index.metaventionsai.com">
+  <img src="https://img.shields.io/badge/Harness_Index_v0.3-a855f7?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0d1117" alt="Harness Index"/>
+</a>
+<a href="https://horizon.metaventionsai.com">
+  <img src="https://img.shields.io/badge/Convergence_Horizon-00d9ff?style=for-the-badge&logo=rss&logoColor=white&labelColor=0d1117" alt="Convergence Horizon"/>
 </a>
 <a href="https://dicoangelo.metaventionsai.com">
   <img src="https://img.shields.io/badge/Engineering_Portfolio-00d9ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio"/>
