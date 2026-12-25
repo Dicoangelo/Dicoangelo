@@ -67,7 +67,7 @@ We formalize sentence-length burstiness as a scale-free point process in word-ti
 
 | Artifact | Domain | Status & Links |
 |:---------|:-------|:---------------|
-| **SeamForge v0.3.0** | Formal-to-physical counterexample compiler: 73 static + 25 dynamic Lean 4.12 theorems, MIT FormalGen Pass-4 closure, 1.35M-shot qLDPC showdown vs IBM Bravyi, SymPy SI-nullspace discovery (`cs.LO`, `quant-ph`, `physics.comp-ph`) | 42 Ed25519+Merkle receipts · 3 CLI auditors · [GitHub](https://github.com/Dicoangelo/seamforge) · [Release v0.3.0](https://github.com/Dicoangelo/seamforge/releases/tag/v0.3.0) · [Issue #013](https://horizon.metaventionsai.com/horizon/2026-12-25-seamforge-v03-closing-formal-physical-seam) |
+| **SeamForge v0.4.1** | Formal-to-physical counterexample compiler: 73 static + 25 dynamic Lean 4.12 theorems, MIT FormalGen Pass-4 closure, 1.35M-shot qLDPC showdown vs IBM Bravyi, SymPy SI-nullspace discovery (`cs.LO`, `quant-ph`, `physics.comp-ph`) | 46 Ed25519+Merkle receipts · 5 CLI auditors · [DOI](https://doi.org/10.5281/zenodo.25641705) · [GitHub](https://github.com/Dicoangelo/seamforge) · [Release v0.4.1](https://github.com/Dicoangelo/seamforge/releases/tag/v0.4.1) · [Issue #013](https://horizon.metaventionsai.com/horizon/2026-12-25-seamforge-v03-closing-formal-physical-seam) |
 | **PinForge v1.6.0 (CavityOSD + `SEAMFORGE_V03_OPT`)** | Circuit-level IBM Bivariate Bicycle qLDPC (`d_Z = d_X = 6/10/11`, Two-Gross `[[288,12,18]]` `-95.6%` vs `RB5`) & surface code decoding (`quant-ph`, `cs.IT`) | Preprint PDF · 12 sealed ledgers · [PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_qec_sota.pdf) · [DOI](https://doi.org/10.5281/zenodo.25546559) · [Release v1.6.0](https://github.com/Dicoangelo/pinforge/releases/tag/v1.6.0) · [Issue #011](https://horizon.metaventionsai.com/horizon/2026-12-22-cross-silo-compiler-qldpc-cavity-osd-dc-kv-cache) |
 | **PinForge-QuasiQuant (7B Triton + MLX)** | GPU-native DC-centered Hadamard Lloyd-Max KV-cache (`A100` BF16 7B `4K-16K`, `101x` MLX Metal) (`cs.LG`, `cs.CL`) | Preprint PDF · [PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_kvcache_sota.pdf) · [DOI](https://doi.org/10.5281/zenodo.25546559) · [Code](https://github.com/Dicoangelo/pinforge) · [Issue #011](https://horizon.metaventionsai.com/horizon/2026-12-22-cross-silo-compiler-qldpc-cavity-osd-dc-kv-cache) |
 | **Darwin-Immune Meta-Harness Evolution** | Goodhart collusion, mind-virus contagion & catastrophic remembering on 365-day telemetry | Preprint PDF (10 pp.) · [PDF](https://github.com/Dicoangelo/darwin-immune-compiler/blob/main/paper/darwin_immune_harness_2026.pdf) · [DOI](https://doi.org/10.5281/zenodo.25546561) · [Code](https://github.com/Dicoangelo/darwin-immune-compiler) |
@@ -86,20 +86,20 @@ I build **sovereign AI agent infrastructure**: cryptographic harness verificatio
 ```
 ┌──────────────────────────────────────────────────────────────────────────────────┐
 │                  METAVENTIONS AI · SOVEREIGN AGENT INFRASTRUCTURE                │
-│                30 Public Repos · 62 Total · 101 Production MCP Tools             │
+│                30 Public Repos · 62 Total · 104 Production MCP Tools             │
 ├──────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                  │
 │  ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐       │
 │  │   CAPTURE    │──>│   ROUTING    │──>│ VERIFICATION │──>│  EVOLUTION   │       │
 │  │              │   │              │   │              │   │              │       │
-│  │ PinDrop v1.0 │   │ Meta-Vengine │   │SeamForge v0.3│   │ PinForge v1.6│       │
+│  │ PinDrop v1.0 │   │ Meta-Vengine │   │SeamForge v0.4│   │ PinForge v1.6│       │
 │  │ ResearchGrav │   │ mlock-lease  │   │ BoundaryCore │   │ DARWIN-ASCENT│       │
 │  │ UCW MCP      │   │ TypeSafe Jev │   │ Harness Idx  │   │ 3D NSGA-II   │       │
 │  └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘       │
 │                                                                                  │
 │      ┌────────────────────────────────────────────────────────────────────┐      │
 │      │                  MCP & MULTI-AGENT ORCHESTRATION                   │      │
-│      │   101 Live MCP Tools · 13 Horizon Dispatches · 98 Lean Theorems    │      │
+│      │   104 Live MCP Tools · 13 Horizon Dispatches · 98 Lean Theorems    │      │
 │      │   Ed25519 + RFC 6962 Merkle Sealed Receipts · Zero-Upload Audit    │      │
 │      └────────────────────────────────────────────────────────────────────┘      │
 │                                        │                                         │
@@ -144,11 +144,11 @@ I build **sovereign AI agent infrastructure**: cryptographic harness verificatio
 <tr>
 <td width="50%" valign="top">
 
-### [SeamForge](https://github.com/Dicoangelo/seamforge) `v0.3.0`
+### [SeamForge](https://github.com/Dicoangelo/seamforge) `v0.4.1`
 **Formal-to-Physical Counterexample Compiler & Universal Audit CLI**
 
-Closes `Lean PASS / Physical Simulator FAIL` seams across continuum physics and qLDPC: **73 static + 25 dynamic Lean 4.12 theorems** (`0 sorry`, `0` warnings), MIT FormalGen Pass-4 closure, **1.35M-shot qLDPC showdown vs IBM Bravyi** (`Pi_hook_TO = 0`), automated SymPy SI-nullspace discovery, **42 Ed25519 + RFC 6962 Merkle receipts**, and **3 drop-in CLI auditors** (`audit-lean`, `audit-stim`, `wrap-ccx`).
-**[GitHub](https://github.com/Dicoangelo/seamforge)** · **[Release v0.3.0](https://github.com/Dicoangelo/seamforge/releases/tag/v0.3.0)** · **[Horizon Issue #013](https://horizon.metaventionsai.com/horizon/2026-12-25-seamforge-v03-closing-formal-physical-seam)**
+Closes `Lean PASS / Physical Simulator FAIL` seams across continuum physics and qLDPC: **73 static + 25 dynamic Lean 4.12 theorems** (`0 sorry`, `0` warnings), MIT FormalGen Pass-4 closure, **1.35M-shot qLDPC showdown vs IBM Bravyi** (`Pi_hook_TO = 0`), automated SymPy SI-nullspace discovery, **46 Ed25519 + RFC 6962 Merkle receipts**, and **5 drop-in CLI auditors** (`audit-lean`, `audit-stim`, `wrap-ccx`, `wrap-openfoam`, `audit-abaqus`).
+**[GitHub](https://github.com/Dicoangelo/seamforge)** · **[Release v0.4.1](https://github.com/Dicoangelo/seamforge/releases/tag/v0.4.1)** · **[DOI](https://doi.org/10.5281/zenodo.25641705)** · **[Horizon Issue #013](https://horizon.metaventionsai.com/horizon/2026-12-25-seamforge-v03-closing-formal-physical-seam)**
 
 `Lean 4.12` `Z3` `SymPy` `Stim` `CalculiX` `Ed25519`
 
@@ -359,14 +359,14 @@ Universal Cognitive Wallet capturing 20.16M graph links and 275K+ cognitive even
 | Metric | Verified Value |
 |:------:|:--------------:|
 | **NeurIPS 2026 (LP4FM) Benchmark** | 27,000+ generations (9 model families × 5 modes × 3 seeds) |
-| **SeamForge (`v0.3.0`)** | 73 static + 25 dynamic Lean 4.12 theorems · 42 Ed25519+Merkle receipts · 3 drop-in CLI auditors |
+| **SeamForge (`v0.4.1`)** | 73 static + 25 dynamic Lean 4.12 theorems · 46 Ed25519+Merkle receipts · 5 drop-in CLI auditors |
 | **PinForge (`v1.6.0`)** | 1.35M-shot qLDPC showdown (`d_Z = d_X = 6/10/11`) · 12 sealed Ed25519+Merkle ledgers |
 | **GitHub Repositories** | 30 public · 62 total |
-| **Public MCP Tools** | 101 (ResearchGravity 50 · NotebookLM CLI 37 · Harness Index 14) |
-| **Harness Index (`v0.3.1`)** | 78 primary specs · 414 typed edges · 89/89 live-verified citations |
+| **Public MCP Tools** | 104 (ResearchGravity 50 · NotebookLM CLI 37 · Harness Index 17) |
+| **Harness Index (`v0.4.0`)** | 81 primary specs · 436 typed edges · 97/97 live-verified citations · Node 22/24 CI |
 | **ResearchGravity Corpus** | 8,162 sessions · 34,202 findings · 8,426 papers · 9,032 URLs |
-| **Verified Test Suites** | Frontier Alpha 1,505 · ResearchGravity 597 · Meta-Vengine 520 · Coordinator 212 · BoundaryCore 79 · PinForge 58 · SeamForge 28 · PinDrop 26 |
-| **Permanent Zenodo DOIs** | 5 archived software & benchmark DOIs (`10.5281/zenodo.25546559` · `25546561` · `25546563` · `25546565` · `25546569`) |
+| **Verified Test Suites** | Frontier Alpha 1,505 · ResearchGravity 597 · Meta-Vengine 520 · Coordinator 212 · BoundaryCore 79 · PinForge 58 · Harness Index 51 · SeamForge 28 · PinDrop 26 |
+| **Permanent Zenodo DOIs** | 6 archived software & benchmark DOIs (`10.5281/zenodo.25641705` · `25628283` · `25626403` · `25546561` · `25546565` · `25546569`) |
 | **Technical Dispatches** | 13 verified issues on *The Convergence Horizon* (live Firestore readership counter + SHA-256 receipts) |
 | **Knowledge Graph & Capture (UCW)** | 20.16M graph links · 275K+ cognitive events |
 | **Self-Heal Auto-Repairs** | 9,153 |
@@ -429,13 +429,13 @@ Universal Cognitive Wallet capturing 20.16M graph links and 275K+ cognitive even
   <img src="https://img.shields.io/badge/Convergence_Horizon_(13_Issues)-00d9ff?style=for-the-badge&logo=rss&logoColor=white&labelColor=0d1117" alt="Convergence Horizon"/>
 </a>
 <a href="https://github.com/Dicoangelo/seamforge">
-  <img src="https://img.shields.io/badge/SeamForge_v0.3.0-a855f7?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="SeamForge v0.3.0"/>
+  <img src="https://img.shields.io/badge/SeamForge_v0.4.1-a855f7?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="SeamForge v0.4.1"/>
 </a>
 <a href="https://github.com/Dicoangelo/pinforge">
   <img src="https://img.shields.io/badge/PinForge_v1.6.0-00d9ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="PinForge v1.6.0"/>
 </a>
 <a href="https://index.metaventionsai.com/">
-  <img src="https://img.shields.io/badge/Harness_Index_v0.3-a855f7?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0d1117" alt="Harness Index"/>
+  <img src="https://img.shields.io/badge/Harness_Index_v0.4.0-a855f7?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0d1117" alt="Harness Index v0.4.0"/>
 </a>
 <a href="https://hq.metaventionsai.com/">
   <img src="https://img.shields.io/badge/Command_HQ-00d9ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Command HQ"/>
