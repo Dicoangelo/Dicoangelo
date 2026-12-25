@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=860&height=40&lines=NeurIPS+2026+(LP4FM)+%C2%B7+Poster+%23114+%C2%B7+Sydney;PinForge+%C2%B7+BoundaryCore+%C2%B7+Harness+Index+%C2%B7+PinDrop;Sovereign+AI+Harnesses+%26+Cryptographic+Verification;Metaventions+AI+%C2%B7+100%2B+Production+MCP+Tools" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=860&height=40&lines=NeurIPS+2026+(LP4FM)+%C2%B7+Poster+%23114+%C2%B7+Sydney;SeamForge+v0.3+%C2%B7+PinForge+v1.6+%C2%B7+BoundaryCore+%C2%B7+Harness+Index;Sovereign+AI+Harnesses+%26+Cryptographic+Verification;Metaventions+AI+%C2%B7+13+Convergence+Horizon+Dispatches" alt="Typing SVG" />
 
 <br/>
 
-[![Metaventions AI](https://img.shields.io/badge/METAVENTIONS.AI-0d1117?style=for-the-badge&logo=safari&logoColor=00d9ff)](https://metaventionsai.com)
+[![Metaventions AI](https://img.shields.io/badge/METAVENTIONS.AI-0d1117?style=for-the-badge&logo=safari&logoColor=00d9ff)](https://www.metaventionsai.com/)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=vercel&logoColor=00d9ff)](https://dicoangelo.metaventionsai.com)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-0d1117?style=for-the-badge&logo=googlescholar&logoColor=00d9ff)](https://scholar.google.com/citations?user=zT3WqY8AAAAJ)
 [![OpenReview](https://img.shields.io/badge/OpenReview-0d1117?style=for-the-badge&logo=arxiv&logoColor=00d9ff)](https://openreview.net/profile?id=~Dico_Angelo1)
@@ -16,8 +16,9 @@
 
 <br/>
 
-[![Harness Index](https://img.shields.io/badge/Harness_Index-0d1117?style=for-the-badge&logo=bookstack&logoColor=00d9ff)](https://index.metaventionsai.com)
-[![Convergence Horizon](https://img.shields.io/badge/Convergence_Horizon-0d1117?style=for-the-badge&logo=rss&logoColor=00d9ff)](https://horizon.metaventionsai.com)
+[![Convergence Horizon](https://img.shields.io/badge/Convergence_Horizon-0d1117?style=for-the-badge&logo=rss&logoColor=00d9ff)](https://horizon.metaventionsai.com/)
+[![Harness Index](https://img.shields.io/badge/Harness_Index-0d1117?style=for-the-badge&logo=bookstack&logoColor=00d9ff)](https://index.metaventionsai.com/)
+[![Command HQ](https://img.shields.io/badge/Command_HQ-0d1117?style=for-the-badge&logo=vercel&logoColor=00d9ff)](https://hq.metaventionsai.com/)
 [![Zero-Upload Auditor](https://img.shields.io/badge/Zero--Upload_Auditor-0d1117?style=for-the-badge&logo=shield&logoColor=00d9ff)](https://hq.metaventionsai.com/audit)
 [![X](https://img.shields.io/badge/@dicoangelo-0d1117?style=for-the-badge&logo=x&logoColor=00d9ff)](https://x.com/dicoangelo)
 [![LinkedIn](https://img.shields.io/badge/dico--angelo-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d9ff)](https://www.linkedin.com/in/dico-angelo/)
@@ -66,10 +67,11 @@ We formalize sentence-length burstiness as a scale-free point process in word-ti
 
 | Artifact | Domain | Status & Links |
 |:---------|:-------|:---------------|
-| **PinForge-CavityOSD v1.3 (v1.4 Sweep)** | Circuit-level IBM Bivariate Bicycle qLDPC & surface code decoding (`quant-ph`, `cs.IT`) | Preprint PDF (13 pp.) · [PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_qec_sota.pdf) · [DOI](https://doi.org/10.5281/zenodo.25546559) · [Code](https://github.com/Dicoangelo/pinforge) |
-| **PinForge-QuasiQuant v1.3** | GPU-native DC-centered Hadamard Lloyd-Max KV-cache (`cs.LG`, `cs.CL`) | Preprint PDF (11 pp.) · [PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_kvcache_sota.pdf) · [DOI](https://doi.org/10.5281/zenodo.25546559) · [Code](https://github.com/Dicoangelo/pinforge) |
+| **SeamForge v0.3.0** | Formal-to-physical counterexample compiler: 73 static + 25 dynamic Lean 4.12 theorems, MIT FormalGen Pass-4 closure, 1.35M-shot qLDPC showdown vs IBM Bravyi, SymPy SI-nullspace discovery (`cs.LO`, `quant-ph`, `physics.comp-ph`) | 42 Ed25519+Merkle receipts · 3 CLI auditors · [GitHub](https://github.com/Dicoangelo/seamforge) · [Release v0.3.0](https://github.com/Dicoangelo/seamforge/releases/tag/v0.3.0) · [Issue #013](https://horizon.metaventionsai.com/horizon/2026-12-25-seamforge-v03-closing-formal-physical-seam) |
+| **PinForge v1.6.0 (CavityOSD + `SEAMFORGE_V03_OPT`)** | Circuit-level IBM Bivariate Bicycle qLDPC (`d_Z = d_X = 6/10/11`, Two-Gross `[[288,12,18]]` `-95.6%` vs `RB5`) & surface code decoding (`quant-ph`, `cs.IT`) | Preprint PDF · 12 sealed ledgers · [PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_qec_sota.pdf) · [DOI](https://doi.org/10.5281/zenodo.25546559) · [Release v1.6.0](https://github.com/Dicoangelo/pinforge/releases/tag/v1.6.0) · [Issue #011](https://horizon.metaventionsai.com/horizon/2026-12-22-cross-silo-compiler-qldpc-cavity-osd-dc-kv-cache) |
+| **PinForge-QuasiQuant (7B Triton + MLX)** | GPU-native DC-centered Hadamard Lloyd-Max KV-cache (`A100` BF16 7B `4K-16K`, `101x` MLX Metal) (`cs.LG`, `cs.CL`) | Preprint PDF · [PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_kvcache_sota.pdf) · [DOI](https://doi.org/10.5281/zenodo.25546559) · [Code](https://github.com/Dicoangelo/pinforge) · [Issue #011](https://horizon.metaventionsai.com/horizon/2026-12-22-cross-silo-compiler-qldpc-cavity-osd-dc-kv-cache) |
 | **Darwin-Immune Meta-Harness Evolution** | Goodhart collusion, mind-virus contagion & catastrophic remembering on 365-day telemetry | Preprint PDF (10 pp.) · [PDF](https://github.com/Dicoangelo/darwin-immune-compiler/blob/main/paper/darwin_immune_harness_2026.pdf) · [DOI](https://doi.org/10.5281/zenodo.25546561) · [Code](https://github.com/Dicoangelo/darwin-immune-compiler) |
-| **The Convergence Horizon (#001-#010)** | Harness tax audits, memory compaction leases, range-nullspace & spectral contagion | 10 Published Dispatches · [Read Online](https://horizon.metaventionsai.com) |
+| **The Convergence Horizon (#001-#013)** | Formal-physical seams, qLDPC/KV-cache compilers, harness tax audits, memory compaction leases, range-nullspace & spectral contagion | **13 Verified Dispatches** · Live Firestore readership counter & SHA-256 receipts · [Read Online](https://horizon.metaventionsai.com/) · [Issue #013](https://horizon.metaventionsai.com/horizon/2026-12-25-seamforge-v03-closing-formal-physical-seam) · [Issue #011](https://horizon.metaventionsai.com/horizon/2026-12-22-cross-silo-compiler-qldpc-cavity-osd-dc-kv-cache) |
 
 ---
 
@@ -84,20 +86,20 @@ I build **sovereign AI agent infrastructure**: cryptographic harness verificatio
 ```
 ┌──────────────────────────────────────────────────────────────────────────────────┐
 │                  METAVENTIONS AI · SOVEREIGN AGENT INFRASTRUCTURE                │
-│                29 Public Repos · 61 Total · 101 Production MCP Tools             │
+│                30 Public Repos · 62 Total · 101 Production MCP Tools             │
 ├──────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                  │
 │  ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐       │
 │  │   CAPTURE    │──>│   ROUTING    │──>│ VERIFICATION │──>│  EVOLUTION   │       │
 │  │              │   │              │   │              │   │              │       │
-│  │ PinDrop v1.0 │   │ Meta-Vengine │   │ BoundaryCore │   │ PinForge v1.4│       │
-│  │ ResearchGrav │   │ mlock-lease  │   │ Harness Idx  │   │ DARWIN-ASCENT│       │
-│  │ UCW MCP      │   │ TypeSafe Jev │   │ ForensicSeal │   │ 3D NSGA-II   │       │
+│  │ PinDrop v1.0 │   │ Meta-Vengine │   │SeamForge v0.3│   │ PinForge v1.6│       │
+│  │ ResearchGrav │   │ mlock-lease  │   │ BoundaryCore │   │ DARWIN-ASCENT│       │
+│  │ UCW MCP      │   │ TypeSafe Jev │   │ Harness Idx  │   │ 3D NSGA-II   │       │
 │  └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘       │
 │                                                                                  │
 │      ┌────────────────────────────────────────────────────────────────────┐      │
 │      │                  MCP & MULTI-AGENT ORCHESTRATION                   │      │
-│      │   101 Live MCP Tools · 11 Council Agents · 212 Coordinator Tests   │      │
+│      │   101 Live MCP Tools · 13 Horizon Dispatches · 98 Lean Theorems    │      │
 │      │   Ed25519 + RFC 6962 Merkle Sealed Receipts · Zero-Upload Audit    │      │
 │      └────────────────────────────────────────────────────────────────────┘      │
 │                                        │                                         │
@@ -124,7 +126,7 @@ I build **sovereign AI agent infrastructure**: cryptographic harness verificatio
 |:-----------------|:-----:|:---------|
 | **[ResearchGravity](https://github.com/Dicoangelo/ResearchGravity)** | 50 | Temporal knowledge graph, hybrid search, coherence, delegation, visual & basix MCP (+47 bundled NotebookLM tools) |
 | **[notebooklm-mcp-cli](https://github.com/Dicoangelo/notebooklm-mcp-cli)** | 37 | Notebook management, source curation, audio/report studio automation |
-| **[Harness Index](https://index.metaventionsai.com)** ([GitHub](https://github.com/Dicoangelo/harness-index)) | 14 | Remote Streamable HTTP `/mcp` + 3 `harness://` resources over 78 Ed25519-signed primary specs & 414 typed edges |
+| **[Harness Index](https://index.metaventionsai.com/)** ([GitHub](https://github.com/Dicoangelo/harness-index)) | 14 | Remote Streamable HTTP `/mcp` + 3 `harness://` resources over 78 Ed25519-signed primary specs & 414 typed edges |
 | **[Meta-Vengine `mlock-lease`](https://github.com/Dicoangelo/meta-vengine)** | Proxy | Pure-stdlib HTTP/SSE/MCP reverse proxy (`mlock serve`), lossless `zlib-9` Merkle vault & 7-vector repo firewall (`mlock scan-repo`) |
 | **[Zero-Upload Auditor](https://hq.metaventionsai.com/audit)** | Client | 100% client-side (`CSP: connect-src 'none'`) SIGTHRASH v2 / KEEL trace & AI Hulud pre-trust auditor |
 
@@ -142,6 +144,41 @@ I build **sovereign AI agent infrastructure**: cryptographic harness verificatio
 <tr>
 <td width="50%" valign="top">
 
+### [SeamForge](https://github.com/Dicoangelo/seamforge) `v0.3.0`
+**Formal-to-Physical Counterexample Compiler & Universal Audit CLI**
+
+Closes `Lean PASS / Physical Simulator FAIL` seams across continuum physics and qLDPC: **73 static + 25 dynamic Lean 4.12 theorems** (`0 sorry`, `0` warnings), MIT FormalGen Pass-4 closure, **1.35M-shot qLDPC showdown vs IBM Bravyi** (`Pi_hook_TO = 0`), automated SymPy SI-nullspace discovery, **42 Ed25519 + RFC 6962 Merkle receipts**, and **3 drop-in CLI auditors** (`audit-lean`, `audit-stim`, `wrap-ccx`).
+**[GitHub](https://github.com/Dicoangelo/seamforge)** · **[Release v0.3.0](https://github.com/Dicoangelo/seamforge/releases/tag/v0.3.0)** · **[Horizon Issue #013](https://horizon.metaventionsai.com/horizon/2026-12-25-seamforge-v03-closing-formal-physical-seam)**
+
+`Lean 4.12` `Z3` `SymPy` `Stim` `CalculiX` `Ed25519`
+
+</td>
+<td width="50%" valign="top">
+
+### [PinForge](https://github.com/Dicoangelo/pinforge) `v1.6.0`
+**Autonomous Cross-Silo R&D Compiler (qLDPC + KV-Cache)**
+
+CavityOSD C++17 qLDPC decoder + SeamForge v0.3.0 **`SEAMFORGE_V03_OPT`** hook-safe schedule (`d_Z = d_X = 6/10/11`, `1.27x-5.90x` `p_L` reduction over 1.35M shots), IBM Two-Gross `[[288,12,18]]` (`-95.6%` vs `RB5`), **7B Triton CUDA (`A100` BF16 `4K-16K`) + `101x` Apple MLX KV-cache**, Google `sinter` plugin, and 12 Ed25519+Merkle sealed ledgers.
+**[GitHub](https://github.com/Dicoangelo/pinforge)** · **[Release v1.6.0](https://github.com/Dicoangelo/pinforge/releases/tag/v1.6.0)** · **[Horizon Issue #011](https://horizon.metaventionsai.com/horizon/2026-12-22-cross-silo-compiler-qldpc-cavity-osd-dc-kv-cache)** · **[DOI](https://doi.org/10.5281/zenodo.25546559)**
+
+`Python` `C++17` `Triton CUDA` `Apple MLX` `sinter`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [The Convergence Horizon](https://horizon.metaventionsai.com/)
+**13 Verified Frontier Dispatches & Cryptographic Research Ledger**
+
+Frontier technical dispatches diagnosing where formal verification, qLDPC, KV-cache, and agent harness bottlenecks shifted, backed by a **live Google Cloud Firestore readership counter**, SHA-256 content receipts, RSS/Atom feeds, and machine-readable `/llms.txt`.
+**[Read Online](https://horizon.metaventionsai.com/)** · **[Issue #013 (SeamForge)](https://horizon.metaventionsai.com/horizon/2026-12-25-seamforge-v03-closing-formal-physical-seam)** · **[Issue #011 (PinForge)](https://horizon.metaventionsai.com/horizon/2026-12-22-cross-silo-compiler-qldpc-cavity-osd-dc-kv-cache)** · **[Metaventions AI](https://www.metaventionsai.com/)**
+
+`13 Dispatches` `Firestore Live` `SHA-256` `RSS/Atom`
+
+</td>
+<td width="50%" valign="top">
+
 ### [Burstiness Engine (LP4FM @ NeurIPS 2026)](https://burstiness-research.metaventionsai.com)
 **Sentence-Length Dispersion Benchmark & Rhythm Lab**
 
@@ -151,19 +188,19 @@ Scale-free point-process formulation of prose rhythm ($B_n$). 27,000+ paired gen
 `Python` `NeurIPS 2026` `NLP Evaluation` `Statistical Auditing`
 
 </td>
-<td width="50%" valign="top">
-
-### [PinForge](https://github.com/Dicoangelo/pinforge) `v1.4.1`
-**Autonomous Cross-Silo R&D Compiler (qLDPC + KV-Cache)**
-
-C++17 Bivariate Bicycle qLDPC Cavity-OSD decoder (35K-shot prestige sweep, `-44.1%` vs `BP+OSD-7`, drop-in Google `sinter` plugin) and GPU-native Hadamard Lloyd-Max KV-cache (`6.70x` Triton CUDA on T4, `101.4x` Apple MLX Metal, `PinForgeKVCache`). 10 Ed25519+Merkle sealed ledgers and 2 preprints.
-**[GitHub](https://github.com/Dicoangelo/pinforge)** · **[DOI](https://doi.org/10.5281/zenodo.25546559)** · **[QEC PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_qec_sota.pdf)** · **[KV-Cache PDF](https://github.com/Dicoangelo/pinforge/blob/main/papers/pinforge_kvcache_sota.pdf)**
-
-`Python` `C++17` `Triton CUDA` `Apple MLX` `sinter`
-
-</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### [Harness Index](https://index.metaventionsai.com/) `v0.3.1`
+**Signed Agent Harness Index & Typed Lite-Graph**
+
+Zero-dependency Node 22 index signed with Ed25519 + JCS + RFC 6962 Merkle proofs: 78 primary-source techniques, 414 typed edges, 10 recipes, 11 playbooks, 89/89 live-verified citations, 14 remote `/mcp` tools, Scalar `/docs`, and `/llms.txt`.
+**[Live Index](https://index.metaventionsai.com/)** · **[GitHub](https://github.com/Dicoangelo/harness-index)** · **[DOI](https://doi.org/10.5281/zenodo.25546563)** · **[Metaventions AI](https://www.metaventionsai.com/)**
+
+`Node.js` `Zero Deps` `Remote MCP` `Merkle` `OpenAPI`
+
+</td>
 <td width="50%" valign="top">
 
 ### [BoundaryCore (`darwin-immune-compiler`)](https://github.com/Dicoangelo/darwin-immune-compiler) `v0.8.1`
@@ -175,17 +212,6 @@ Zero-dependency pure-Python stdlib compiler: 3D NSGA-II, BH-FDR Dead-Salmon gate
 `Python stdlib` `Zero Deps` `Spectral Verification` `Ed25519`
 
 </td>
-<td width="50%" valign="top">
-
-### [Harness Index](https://index.metaventionsai.com) `v0.3.1`
-**Signed Agent Harness Index & Typed Lite-Graph**
-
-Zero-dependency Node 22 index signed with Ed25519 + JCS + RFC 6962 Merkle proofs: 78 primary-source techniques, 414 typed edges, 10 recipes, 11 playbooks, 89/89 live-verified citations, 14 remote `/mcp` tools, Scalar `/docs`, and `/llms.txt`.
-**[Live Index](https://index.metaventionsai.com)** · **[GitHub](https://github.com/Dicoangelo/harness-index)** · **[DOI](https://doi.org/10.5281/zenodo.25546563)**
-
-`Node.js` `Zero Deps` `Remote MCP` `Merkle` `OpenAPI`
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
@@ -194,7 +220,7 @@ Zero-dependency Node 22 index signed with Ed25519 + JCS + RFC 6962 Merkle proofs
 **Research Intelligence Corpus & MCP Suite**
 
 Verified local corpus of 8,162 sessions, 34,202 findings, 8,426 papers, and 9,032 URLs. 50 MCP tools (39 core + 8 visual + 3 basix), Phase 1-5 Meta-Harness Compiler, Darwin-Immune Evolver, and 597 pytest tests.
-**[GitHub](https://github.com/Dicoangelo/ResearchGravity)** · **[Metaventions AI](https://metaventionsai.com)**
+**[GitHub](https://github.com/Dicoangelo/ResearchGravity)** · **[Metaventions AI](https://www.metaventionsai.com/)**
 
 `Python` `SQLite` `Qdrant` `MCP`
 
@@ -249,11 +275,11 @@ Local CLI and offline 5-workspace Web Studio producing `<8 KB` RFC 8032 Ed25519 
 </td>
 <td width="50%" valign="top">
 
-### [OS-App](https://app.metaventionsai.com) & [Command HQ](https://hq.metaventionsai.com)
+### [OS-App](https://app.metaventionsai.com) & [Command HQ](https://hq.metaventionsai.com/)
 **Sovereign AI Desktop Shell & Convergence Control Plane**
 
-React 19 + Vite + Zustand desktop shell gated by TypeSafe `Jev` judgments alongside Metaventions Command HQ, *The Convergence Horizon* (10 issues), and the client-side Zero-Upload Auditor.
-**[OS-App](https://app.metaventionsai.com)** · **[Command HQ](https://hq.metaventionsai.com)** · **[Horizon](https://horizon.metaventionsai.com)**
+React 19 + Vite + Zustand desktop shell gated by TypeSafe `Jev` judgments alongside Metaventions Command HQ, the client-side Zero-Upload Auditor, and *The Convergence Horizon* (13 issues).
+**[Metaventions AI](https://www.metaventionsai.com/)** · **[Command HQ](https://hq.metaventionsai.com/)** · **[OS-App](https://app.metaventionsai.com)** · **[Horizon](https://horizon.metaventionsai.com/)**
 
 `React 19` `TypeScript` `TypeSafe Jev` `Zustand`
 
@@ -298,6 +324,7 @@ Universal Cognitive Wallet capturing 20.16M graph links and 275K+ cognitive even
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Lean 4](https://img.shields.io/badge/Lean_4.12-0d1117?style=for-the-badge&logoColor=00d9ff&color=a855f7)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
@@ -332,13 +359,15 @@ Universal Cognitive Wallet capturing 20.16M graph links and 275K+ cognitive even
 | Metric | Verified Value |
 |:------:|:--------------:|
 | **NeurIPS 2026 (LP4FM) Benchmark** | 27,000+ generations (9 model families × 5 modes × 3 seeds) |
-| **GitHub Repositories** | 29 public · 61 total |
+| **SeamForge (`v0.3.0`)** | 73 static + 25 dynamic Lean 4.12 theorems · 42 Ed25519+Merkle receipts · 3 drop-in CLI auditors |
+| **PinForge (`v1.6.0`)** | 1.35M-shot qLDPC showdown (`d_Z = d_X = 6/10/11`) · 12 sealed Ed25519+Merkle ledgers |
+| **GitHub Repositories** | 30 public · 62 total |
 | **Public MCP Tools** | 101 (ResearchGravity 50 · NotebookLM CLI 37 · Harness Index 14) |
-| **Harness Index (`v0.3.0`)** | 78 primary specs · 414 typed edges · 89/89 live-verified citations |
+| **Harness Index (`v0.3.1`)** | 78 primary specs · 414 typed edges · 89/89 live-verified citations |
 | **ResearchGravity Corpus** | 8,162 sessions · 34,202 findings · 8,426 papers · 9,032 URLs |
-| **Verified Test Suites** | Frontier Alpha 1,505 · ResearchGravity 597 · Meta-Vengine 520 · Coordinator 212 · BoundaryCore 79 · PinForge 45 · PinDrop 26 |
+| **Verified Test Suites** | Frontier Alpha 1,505 · ResearchGravity 597 · Meta-Vengine 520 · Coordinator 212 · BoundaryCore 79 · PinForge 58 · SeamForge 28 · PinDrop 26 |
 | **Permanent Zenodo DOIs** | 5 archived software & benchmark DOIs (`10.5281/zenodo.25546559` · `25546561` · `25546563` · `25546565` · `25546569`) |
-| **Technical Dispatches** | 10 issues on *The Convergence Horizon* |
+| **Technical Dispatches** | 13 verified issues on *The Convergence Horizon* (live Firestore readership counter + SHA-256 receipts) |
 | **Knowledge Graph & Capture (UCW)** | 20.16M graph links · 275K+ cognitive events |
 | **Self-Heal Auto-Repairs** | 9,153 |
 
@@ -392,23 +421,26 @@ Universal Cognitive Wallet capturing 20.16M graph links and 275K+ cognitive even
 
 <br/>
 
-*Focused on: Statistical LLM Evaluation (NeurIPS 2026 LP4FM) · Cross-Silo R&D & qLDPC/KV-Cache (PinForge) · Adversarial-Immune Harnesses (BoundaryCore & Harness Index) · Cryptographic Context & Memory Locks (PinDrop & `mlock-lease`) · Forensic AI (FriendlyFace) · Quantitative Finance (Frontier Alpha)*
+*Focused on: Formal-to-Physical Verification (SeamForge) · Cross-Silo R&D & qLDPC/KV-Cache (PinForge) · Statistical LLM Evaluation (NeurIPS 2026 LP4FM) · Adversarial-Immune Harnesses (BoundaryCore & Harness Index) · Cryptographic Context & Memory Locks (PinDrop & `mlock-lease`) · Forensic AI (FriendlyFace) · Quantitative Finance (Frontier Alpha)*
 
 <br/>
 
-<a href="https://burstiness-research.metaventionsai.com">
-  <img src="https://img.shields.io/badge/NeurIPS_2026_LP4FM_Paper-00d9ff?style=for-the-badge&logo=arxiv&logoColor=white&labelColor=0d1117" alt="NeurIPS 2026 Paper"/>
+<a href="https://horizon.metaventionsai.com/">
+  <img src="https://img.shields.io/badge/Convergence_Horizon_(13_Issues)-00d9ff?style=for-the-badge&logo=rss&logoColor=white&labelColor=0d1117" alt="Convergence Horizon"/>
 </a>
-<a href="https://index.metaventionsai.com">
+<a href="https://github.com/Dicoangelo/seamforge">
+  <img src="https://img.shields.io/badge/SeamForge_v0.3.0-a855f7?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="SeamForge v0.3.0"/>
+</a>
+<a href="https://github.com/Dicoangelo/pinforge">
+  <img src="https://img.shields.io/badge/PinForge_v1.6.0-00d9ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="PinForge v1.6.0"/>
+</a>
+<a href="https://index.metaventionsai.com/">
   <img src="https://img.shields.io/badge/Harness_Index_v0.3-a855f7?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0d1117" alt="Harness Index"/>
 </a>
-<a href="https://horizon.metaventionsai.com">
-  <img src="https://img.shields.io/badge/Convergence_Horizon-00d9ff?style=for-the-badge&logo=rss&logoColor=white&labelColor=0d1117" alt="Convergence Horizon"/>
+<a href="https://hq.metaventionsai.com/">
+  <img src="https://img.shields.io/badge/Command_HQ-00d9ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Command HQ"/>
 </a>
-<a href="https://dicoangelo.metaventionsai.com">
-  <img src="https://img.shields.io/badge/Engineering_Portfolio-00d9ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio"/>
-</a>
-<a href="https://metaventionsai.com">
+<a href="https://www.metaventionsai.com/">
   <img src="https://img.shields.io/badge/Metaventions_AI-00d9ff?style=for-the-badge&logo=safari&logoColor=white&labelColor=0d1117" alt="Metaventions AI"/>
 </a>
 
