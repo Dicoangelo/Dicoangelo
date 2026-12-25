@@ -126,11 +126,11 @@ I build **sovereign AI agent infrastructure**: cryptographic harness verificatio
 |:-----------------|:-----:|:---------|
 | **[ResearchGravity](https://github.com/Dicoangelo/ResearchGravity)** | 50 | Temporal knowledge graph, hybrid search, coherence, delegation, visual & basix MCP (+47 bundled NotebookLM tools) |
 | **[notebooklm-mcp-cli](https://github.com/Dicoangelo/notebooklm-mcp-cli)** | 37 | Notebook management, source curation, audio/report studio automation |
-| **[Harness Index](https://index.metaventionsai.com/)** ([GitHub](https://github.com/Dicoangelo/harness-index)) | 14 | Remote Streamable HTTP `/mcp` + 3 `harness://` resources over 78 Ed25519-signed primary specs & 414 typed edges |
+| **[Harness Index](https://index.metaventionsai.com/)** ([GitHub](https://github.com/Dicoangelo/harness-index)) | 17 | Remote Streamable HTTP `/mcp` + 4 `harness://` resources + 3 prompts over 81 Ed25519/Merkle-signed specs & 436 typed edges |
 | **[Meta-Vengine `mlock-lease`](https://github.com/Dicoangelo/meta-vengine)** | Proxy | Pure-stdlib HTTP/SSE/MCP reverse proxy (`mlock serve`), lossless `zlib-9` Merkle vault & 7-vector repo firewall (`mlock scan-repo`) |
 | **[Zero-Upload Auditor](https://hq.metaventionsai.com/audit)** | Client | 100% client-side (`CSP: connect-src 'none'`) SIGTHRASH v2 / KEEL trace & AI Hulud pre-trust auditor |
 
-**101 public MCP tools** across live servers, paired with cryptographic verification and zero-upload local tooling.
+**104 public MCP tools** across live servers, paired with cryptographic verification and zero-upload local tooling.
 
 </div>
 
@@ -192,11 +192,11 @@ Scale-free point-process formulation of prose rhythm ($B_n$). 27,000+ paired gen
 <tr>
 <td width="50%" valign="top">
 
-### [Harness Index](https://index.metaventionsai.com/) `v0.3.1`
+### [Harness Index](https://index.metaventionsai.com/) `v0.4.0`
 **Signed Agent Harness Index & Typed Lite-Graph**
 
-Zero-dependency Node 22 index signed with Ed25519 + JCS + RFC 6962 Merkle proofs: 78 primary-source techniques, 414 typed edges, 10 recipes, 11 playbooks, 89/89 live-verified citations, 14 remote `/mcp` tools, Scalar `/docs`, and `/llms.txt`.
-**[Live Index](https://index.metaventionsai.com/)** · **[GitHub](https://github.com/Dicoangelo/harness-index)** · **[DOI](https://doi.org/10.5281/zenodo.25546563)** · **[Metaventions AI](https://www.metaventionsai.com/)**
+Zero-dependency Node 22 index signed with Ed25519 + JCS + per-entry RFC 6962 Merkle inclusion proofs: 81 primary-source techniques, 436 typed edges, conflict-free stack recommender, 10 clean recipes, 11 playbooks, 97/97 live-verified citations, 17 remote `/mcp` tools + 4 resources + 3 prompts, Scalar `/docs`, and Node 22/24 CI.
+**[Live Index](https://index.metaventionsai.com/)** · **[GitHub](https://github.com/Dicoangelo/harness-index)** · **[Release v0.4.0](https://github.com/Dicoangelo/harness-index/releases/tag/v0.4.0)** · **[DOI](https://doi.org/10.5281/zenodo.25546562)** · **[Metaventions AI](https://www.metaventionsai.com/)**
 
 `Node.js` `Zero Deps` `Remote MCP` `Merkle` `OpenAPI`
 
